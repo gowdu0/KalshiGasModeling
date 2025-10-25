@@ -1,0 +1,41 @@
+================================================================================
+KALSHI CONTRACT ANALYSIS: US Gas Prices November 2025 > $3.00
+================================================================================
+
+Analysis Date: 2025-10-25 15:12:20
+Data as of: 2025-10-24
+
+CURRENT MARKET POSITION:
+  Current Price: $3.019/gallon
+  Target Price: $3.00/gallon
+  Gap: $0.019
+  % Change Needed: -0.63%
+  Days to November 2025 end: 37
+
+HISTORICAL CONTEXT:
+  Historical probability of >$3.00: 52.5%
+  November historical probability: 46.7%
+  Current vs Historical:
+    - Price is ABOVE $3.00 threshold
+
+DATASETS GENERATED:
+  1. data/gas_prices_daily_processed.csv - Full daily dataset with all features
+  2. data/gas_prices_weekly_processed.csv - Weekly aggregated dataset
+  3. data/november_historical.csv - November-specific historical data
+  4. data/current_market_snapshot.csv - Current market snapshot
+
+KEY FEATURES FOR MODELING:
+  - Price levels (retail, WTI, RBOB, Brent)
+  - Spreads (crack spread, retail spread)
+  - Momentum indicators (30d, 60d, 90d, 180d)
+  - Volatility measures (30d, 60d, 90d rolling)
+  - Lagged prices (1m, 2m, 3m, 6m, 12m)
+  - Seasonal indicators (month, quarter, summer/winter)
+  - Binary target (above_3)
+
+NEXT STEPS FOR MODELING:
+  1. ARIMA - Forecast November 2025 price point estimate
+  2. VAR - Multi-variable system forecast (WTI -> RBOB -> Retail)
+  3. GARCH - Volatility forecast for uncertainty quantification
+  4. Monte Carlo - Probability distribution of November outcomes
+  5. Machine Learning - Binary classification (above/below $3.00)

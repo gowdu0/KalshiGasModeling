@@ -1,0 +1,11 @@
+metric,value
+current_date,2025-10-24
+retail_gas_price,3.019
+wti_crude_price,58.34
+rbob_futures_price,1.922700047492981
+crack_spread,0.5336524284453619
+retail_spread,1.0962999525070192
+target_price,3.0
+gap_to_target,0.019000000000000128
+pct_change_needed,-0.6293474660483689
+days_to_november_2025,37

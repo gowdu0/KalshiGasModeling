@@ -1,0 +1,16 @@
+================================================================================
+KALSHI CONTRACT ANALYSIS REPORT
+US Gas Prices November 2025 > $3.00
+================================================================================
+
+Analysis Date: 2025-10-25 15:21:22
+
+FINAL RECOMMENDATION: MODERATE SELL (NO)
+Ensemble Probability: 40.2%
+
+Current Price: $3.019/gal
+Days to November: 37
+
+Historical Prob: 47.1%
+Options Prob: 20.2%
+Ensemble Prob: 40.2%

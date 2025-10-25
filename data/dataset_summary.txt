@@ -1,0 +1,21 @@
+Gas Price Data - Processing Summary
+============================================================
+
+Processing Date: 2025-10-25 15:12:16
+
+DAILY DATASET
+  File: data/gas_prices_daily_processed.csv
+  Shape: (4126, 24)
+  Date Range: 2010-01-01 00:00:00 to 2025-10-24 00:00:00
+  Columns: ['retail_gas_price', 'wti_crude_price', 'brent_crude_price', 'rbob_futures_price', 'wti_futures_price', 'wti_per_gallon', 'crack_spread', 'retail_spread', 'refining_margin', 'retail_gas_price_returns', 'retail_gas_price_log_returns', 'wti_crude_price_returns', 'wti_crude_price_log_returns', 'brent_crude_price_returns', 'brent_crude_price_log_returns', 'rbob_futures_price_returns', 'rbob_futures_price_log_returns', 'wti_futures_price_returns', 'wti_futures_price_log_returns', 'retail_gas_price_volatility_30d', 'wti_crude_price_volatility_30d', 'brent_crude_price_volatility_30d', 'rbob_futures_price_volatility_30d', 'wti_futures_price_volatility_30d']
+
+WEEKLY DATASET
+  File: data/gas_prices_weekly_processed.csv
+  Shape: (820, 24)
+  Date Range: 2010-02-12 00:00:00 to 2025-10-24 00:00:00
+  Columns: ['retail_gas_price', 'wti_crude_price', 'brent_crude_price', 'rbob_futures_price', 'wti_futures_price', 'wti_per_gallon', 'crack_spread', 'retail_spread', 'refining_margin', 'retail_gas_price_returns', 'retail_gas_price_log_returns', 'wti_crude_price_returns', 'wti_crude_price_log_returns', 'brent_crude_price_returns', 'brent_crude_price_log_returns', 'rbob_futures_price_returns', 'rbob_futures_price_log_returns', 'wti_futures_price_returns', 'wti_futures_price_log_returns', 'retail_gas_price_volatility_30d', 'wti_crude_price_volatility_30d', 'brent_crude_price_volatility_30d', 'rbob_futures_price_volatility_30d', 'wti_futures_price_volatility_30d']
+
+DATA SOURCES
+  - Federal Reserve Economic Data (FRED)
+  - Yahoo Finance
+

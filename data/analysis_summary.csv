@@ -1,0 +1,11 @@
+metric,value
+current_date,2025-10-24
+retail_gas_price,3.019
+wti_crude_price,58.34
+target_price,3.0
+gap_to_target,0.019000000000000128
+days_to_november,37
+hist_probability,47.05882352941176
+options_probability,20.162677181934846
+ensemble_probability,40.21209676837037
+recommendation,MODERATE SELL (NO)
