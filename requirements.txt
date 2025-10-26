@@ -10,6 +10,8 @@ plotly>=5.18.0
 # Data fetching
 yfinance>=0.2.36
 pandas-datareader>=0.10.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
 
 # Statistical analysis
 statsmodels>=0.14.0
